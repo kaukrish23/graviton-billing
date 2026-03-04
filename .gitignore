@@ -1,0 +1,9 @@
+target/
+*.class
+*.jar
+logs/
+.idea/
+*.iml
+.classpath
+.project
+.settings/

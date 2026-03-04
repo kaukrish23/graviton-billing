@@ -1,0 +1,12 @@
+{
+  "services": [
+    { "serviceId": "S1", "creditsPerUsage": 1 },
+    { "serviceId": "S2", "creditsPerUsage": 2 },
+    { "serviceId": "S3", "creditsPerUsage": 3 }
+  ],
+  "packages": [
+    { "packageId": "BASIC",    "credits": 500, "priceUsd": 100.00 },
+    { "packageId": "STANDARD", "credits": 650, "priceUsd": 225.00 },
+    { "packageId": "PREMIUM",  "credits": 500, "priceUsd": 450.00 }
+  ]
+}

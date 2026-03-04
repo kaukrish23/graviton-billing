@@ -1,0 +1,7 @@
+[
+  { "customerId": "C1", "packageId": "BASIC",    "timestamp": "2026-03-02T12:53:00.000Z" },
+  { "customerId": "C2", "packageId": "STANDARD", "timestamp": "2026-03-02T12:53:00.000Z" },
+  { "customerId": "C3", "packageId": "PREMIUM",  "timestamp": "2026-03-02T12:53:00.000Z" },
+  { "customerId": "C1", "packageId": "STANDARD", "timestamp": "2026-03-02T12:53:00.000Z" },
+  { "customerId": "C2", "packageId": "BASIC",    "timestamp": "2026-03-02T12:53:00.000Z" }
+]
